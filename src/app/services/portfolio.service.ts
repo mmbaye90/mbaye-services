@@ -254,9 +254,10 @@ export class PortfolioService {
     projects: [
       {
         id: '1',
-        title: 'Plateforme E-Commerce',
+        title: 'Gestion scolaire',
         category: 'Fullstack',
-        image: 'assets/images/projects/ecommerce.webp',
+        image: 'assets/images/projects/gestion-scolaire.webp',
+        link: 'https://novaedu.fr/',
       },
       {
         id: '2',

@@ -32,6 +32,7 @@ export class LanguageService {
       'skills.desc':
         'I will help you build your brand and grow your business. I create clarifying strategy, beautiful logo and identity design.',
       'projects.title': 'Latest projects',
+      'projects.backHome': 'Back to home',
       'partners.title': 'Best',
       'partners.title.end': 'Partners',
       'testimonials.title': 'Hey, this is',
@@ -79,6 +80,7 @@ export class LanguageService {
       'skills.desc':
         'Je vous aiderai à construire votre marque et développer votre entreprise. Je crée une stratégie claire, un logo et une identité visuelle de qualité.',
       'projects.title': 'Projets récents',
+      'projects.backHome': "Retour à l'accueil",
       'partners.title': 'Meilleurs',
       'partners.title.end': 'Partenaires',
       'testimonials.title': 'Découvrez les',

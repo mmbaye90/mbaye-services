@@ -16,7 +16,7 @@ export class ProjectsComponent implements OnInit {
   projects: Project[] = [];
   activeBgIndex = 0;
   projectBgs = [
-    'assets/images/projects/ecommerce.webp',
+    'assets/images/projects/gestion-scolaire.webp',
     'assets/images/projects/dashboard.webp',
     'assets/images/projects/api-gateway.webp',
     'assets/images/projects/mobile-app.webp',

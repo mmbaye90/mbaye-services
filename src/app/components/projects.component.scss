@@ -47,6 +47,20 @@
     position: relative;
     z-index: 2;
   }
+  .back-home {
+    display: inline-flex;
+    margin-bottom: 1rem;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.875rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1px solid $accent-yellow;
+    padding-bottom: 0.25rem;
+    &:hover {
+      color: $accent-yellow;
+      text-decoration: none;
+    }
+  }
   .intro-overlay {
     position: relative;
     z-index: 1;

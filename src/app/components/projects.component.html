@@ -8,11 +8,15 @@
     <div class="intro">
       <div class="scroll-wrap">
         <div class="container">
+          <a href="#home" class="back-home">&larr; {{ 'projects.backHome' | translate }}</a>
           <h2 class="text-white">{{ 'projects.title' | translate }}</h2>
           <div class="projects-grid">
             <div class="col-project-box" *ngFor="let project of projects; let i = index"
                  (mouseenter)="changeBg(i)">
-              <a href="#" class="project-box">
+              <a [href]="project.link || '#'"
+                 [attr.target]="project.link ? '_blank' : null"
+                 [attr.rel]="project.link ? 'noopener noreferrer' : null"
+                 class="project-box">
                 <div class="project-box-inner">
                   <h4>{{ project.title }}</h4>
                   <div class="project-category">{{ project.category }}</div>
