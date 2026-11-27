@@ -384,6 +384,11 @@ body.menu-is-open {
   overflow: hidden;
 }
 
+// Video modal open state
+body.video-is-open {
+  overflow: hidden;
+}
+
 // Intro scroll animation (matching original Denzel pagePiling behavior)
 .section:not(#home) .intro {
   animation: fadeIn 0.5s ease-out;

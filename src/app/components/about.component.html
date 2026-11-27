@@ -12,15 +12,22 @@
           </div>
           <div class="about-image-col">
             <div class="about-image-wrap" [style.backgroundImage]="'url(' + portfolioData?.about?.image + ')'">
-              <a href="#" class="icon-play"></a>
+              <button type="button" class="icon-play" (click)="openVideo()" aria-label="Lire la vidéo de présentation"></button>
               <div class="experience-info">
                 <div class="experience-number">{{ portfolioData?.about?.yearsExperience }}</div>
-                <div class="experience-text">ans</div>
+                <div class="experience-text">ans d'expériences</div>
               </div>
             </div>
           </div>
         </div>
       </div>
+    </div>
+  </div>
+
+  <div class="video-modal" *ngIf="videoOpen" (click)="closeVideo()">
+    <div class="video-dialog" (click)="$event.stopPropagation()" role="dialog" aria-modal="true" aria-label="Vidéo de présentation">
+      <button type="button" class="video-close" (click)="closeVideo()" aria-label="Fermer la vidéo">&times;</button>
+      <video #presentationVideo [src]="videoSource" controls autoplay playsinline preload="metadata"></video>
     </div>
   </div>
 </section>
