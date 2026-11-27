@@ -178,6 +178,8 @@ $yellow: #D4F21B;
   &:nth-child(4) .progress-bar { transition-delay: 0.55s; }
   &:nth-child(5) .progress-bar { transition-delay: 0.7s; }
   &:nth-child(6) .progress-bar { transition-delay: 0.85s; }
+  &:nth-child(7) .progress-bar { transition-delay: 1s; }
+  &:nth-child(8) .progress-bar { transition-delay: 1.15s; }
 }
 
 @media (max-width: $desktop) {

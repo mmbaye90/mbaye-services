@@ -69,6 +69,8 @@ export class PortfolioService {
       { name: 'MongoDB / PostgreSQL', percentage: 80, category: 'Database' },
       { name: 'Docker / DevOps', percentage: 70, category: 'DevOps' },
       { name: 'UI/UX Design', percentage: 65, category: 'Design' },
+      { name: 'Enterprise Java Applications', percentage: 95, category: 'Backend' },
+      { name: 'Spring Boot, JEE, Flutter', percentage: 90, category: 'Fullstack' },
     ],
     projects: [
       {
@@ -246,6 +248,8 @@ export class PortfolioService {
       { name: 'MongoDB / PostgreSQL', percentage: 80, category: 'Base de données' },
       { name: 'Docker / DevOps', percentage: 70, category: 'DevOps' },
       { name: 'UI/UX Design', percentage: 65, category: 'Design' },
+      { name: 'Enterprise Java Applications', percentage: 95, category: 'Backend' },
+      { name: 'Spring Boot, JEE, Flutter', percentage: 90, category: 'Fullstack' },
     ],
     projects: [
       {
