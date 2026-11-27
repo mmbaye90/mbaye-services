@@ -25,7 +25,9 @@ export class ProjectsComponent implements OnInit {
   ];
 
   ngOnInit(): void {
-    this.projects = this.portfolioService.getProjects();
+    this.portfolioService.portfolio$.subscribe(data => {
+      this.projects = data.projects;
+    });
   }
 
   changeBg(index: number): void {

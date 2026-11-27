@@ -16,6 +16,8 @@ export class ExperienceComponent implements OnInit {
   experiences: Experience[] = [];
 
   ngOnInit(): void {
-    this.experiences = this.portfolioService.getExperiences();
+    this.portfolioService.portfolio$.subscribe(data => {
+      this.experiences = data.experiences;
+    });
   }
 }

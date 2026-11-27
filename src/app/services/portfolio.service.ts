@@ -30,7 +30,7 @@ export class PortfolioService {
         'Flutter Mobile Apps',
         'Software Architecture',
       ],
-      yearsExperience: 5,
+      yearsExperience: 2,
       image: 'assets/images/bg/portfolio/myPicture.png',
     },
     experiences: [
@@ -207,14 +207,14 @@ export class PortfolioService {
         'Applications mobiles Flutter',
         'Architecture logicielle',
       ],
-      yearsExperience: 5,
+      yearsExperience: 2,
       image: 'assets/images/bg/portfolio/myPicture.png',
     },
     experiences: [
       {
         id: '1',
         year: '2022-2025',
-        company: 'Tech Solutions',
+        company: 'Solutions Tech',
         description:
           'Direction du développement d\'applications web évolutives avec Angular, Node.js et PostgreSQL. Architecture de microservices et mentorat de développeurs juniors.',
         link: '',
@@ -223,7 +223,7 @@ export class PortfolioService {
       {
         id: '2',
         year: '2020-2022',
-        company: 'Digital Agency',
+        company: 'Agence Digitale',
         description:
           'Création d\'applications web responsives et d\'API REST. Collaboration avec les équipes de design pour des implémentations pixel-perfect.',
         link: '',
@@ -289,13 +289,13 @@ export class PortfolioService {
       {
         id: '1',
         author: 'Amanda',
-        company: 'Tech Solutions',
+        company: 'Solutions Tech',
         text: 'Mbaye est un développeur exceptionnel qui fournit constamment un travail de haute qualité. Son expertise en développement fullstack a fait le succès de nos projets.',
       },
       {
         id: '2',
         author: 'John',
-        company: 'Digital Agency',
+        company: 'Agence Digitale',
         text: 'Travailler avec Mbaye a été une excellente expérience. Ses compétences techniques et son souci du détail sont impressionnants. Il se soucie vraiment de la qualité de son travail.',
       },
       {
@@ -307,7 +307,7 @@ export class PortfolioService {
       {
         id: '4',
         author: 'David',
-        company: 'Freelance Client',
+        company: 'Client Freelance',
         text: 'Je recommande vivement Mbaye pour tout projet de développement fullstack. Professionnel, fiable et techniquement brillant.',
       },
     ],
@@ -375,25 +375,5 @@ export class PortfolioService {
 
   getPortfolioData(): Observable<PortfolioData> {
     return this.portfolio$;
-  }
-
-  getExperiences() {
-    return this.portfolioSubject.value.experiences;
-  }
-
-  getSkills() {
-    return this.portfolioSubject.value.skills;
-  }
-
-  getProjects() {
-    return this.portfolioSubject.value.projects;
-  }
-
-  getTestimonials() {
-    return this.portfolioSubject.value.testimonials;
-  }
-
-  getBlogPosts() {
-    return this.portfolioSubject.value.blogPosts;
   }
 }

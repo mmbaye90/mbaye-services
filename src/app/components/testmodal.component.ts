@@ -17,7 +17,9 @@ export class TestmodalComponent implements OnInit {
   currentIndex = 0;
 
   ngOnInit(): void {
-    this.testimonials = this.portfolioService.getTestimonials();
+    this.portfolioService.portfolio$.subscribe(data => {
+      this.testimonials = data.testimonials;
+    });
   }
 
   next(): void {

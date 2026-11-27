@@ -16,6 +16,8 @@ export class BlogComponent implements OnInit {
   blogPosts: BlogPost[] = [];
 
   ngOnInit(): void {
-    this.blogPosts = this.portfolioService.getBlogPosts();
+    this.portfolioService.portfolio$.subscribe(data => {
+      this.blogPosts = data.blogPosts;
+    });
   }
 }

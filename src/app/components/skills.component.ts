@@ -16,6 +16,8 @@ export class SkillsComponent implements OnInit {
   skills: Skill[] = [];
 
   ngOnInit(): void {
-    this.skills = this.portfolioService.getSkills();
+    this.portfolioService.portfolio$.subscribe(data => {
+      this.skills = data.skills;
+    });
   }
 }

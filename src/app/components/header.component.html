@@ -27,15 +27,6 @@
 </nav>
 
 <nav class="navbar-bottom">
-  <div class="social">
-    <ul class="social-icons">
-      <li *ngFor="let social of portfolioData?.socialMedia">
-        <a [href]="social.url" target="_blank" rel="noopener noreferrer"
-           [innerHtml]="getSocialIcon(social.icon)">
-        </a>
-      </li>
-    </ul>
-  </div>
   <div class="copy">&copy; Mbaye. {{ currentYear }}.</div>
 </nav>
 
